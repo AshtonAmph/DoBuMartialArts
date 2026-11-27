@@ -102,7 +102,7 @@ nav.main a:hover {
     color: var(--textheadings);
 }
 
-/* active naviagtion page link turns red */
+/* turns active naviagtion page link red */
 body.home nav.main a[href="index.html"],
 body.lessons nav.main a[href="lessons.html"],
 body.membership nav.main a[href="membership.html"],
@@ -176,7 +176,7 @@ div.boxrow {
 div.box {
     display: flex;
     flex-direction: column;
-    flex: 1 1 400px;
+    flex: 1 1 400px; /* allows the image to grow or shrink from 400px if there is enough room */
     max-width: 500px;
     box-sizing: border-box;
     padding: 0.8rem;
@@ -225,7 +225,7 @@ footer {
 }
 
 nav.footernav {
-    order: 1;
+    order: 1; /* used to rearrange the footer */
 }
 
 nav.footernav ul {
@@ -255,7 +255,7 @@ nav.media a {
     display: block;
     width: 100px;
     height: 100px;
-    text-indent: -999999px;
+    text-indent: -99999px;
     background-size: contain;
 }
 
@@ -353,7 +353,7 @@ div.schedulerow {
 
 div.boximg {
     position: relative;
-    flex: 1 1 300px;
+    flex: 1 1 400px; /* allows the image to grow or shrink from 400px if there is enough room */
     max-width: 500px;
 }
 
