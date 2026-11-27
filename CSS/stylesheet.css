@@ -253,10 +253,9 @@ nav.media ul {
 
 nav.media a {
     display: block;
-    width: 100px;
-    height: 100px;
-    text-indent: -99999px;
-    background-size: contain;
+    width: 70px;
+    height: 70px;
+    text-indent: -9999px;
 }
 
 nav.media a:hover {
@@ -274,6 +273,10 @@ nav.media a.twitter {
 }
 nav.media a.instagram {
     background: transparent url('../OpImg/instagram100x100.png') no-repeat center;
+}
+
+nav.media a.tiktok, nav.media a.facebook, nav.media a.instagram, nav.media a.twitter {
+    background-size: contain;
 }
 
 a.footerlogo {
@@ -305,7 +308,7 @@ input, textarea, select {
 
 /*-- homepage --*/
 body.home header {
-    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)) ,var(--headerfooterbackground) url('../OpImg/herobanner1920x1000.jpg') no-repeat fixed top right;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)) ,var(--headerfooterbackground) url('../OpImg/herobanner1920x1000.jpg') no-repeat fixed top right; /* linear-gradient puts a dark see through black infront of the hero banner */
     background-size: cover;
     flex-direction: column;
     justify-content: space-between;
@@ -551,15 +554,6 @@ div.address {
     body.home header h1 a {
         width: 170px;
         height: 258px;
-    }
-
-    nav.media a {
-        width: 70px;
-        height: 70px;
-    }
-
-    nav.media a.tiktok, nav.media a.facebook, nav.media a.instagram, nav.media a.twitter {
-        background-size: contain;
     }
 }
 
