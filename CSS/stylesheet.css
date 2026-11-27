@@ -1,0 +1,674 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+
+/*--- Global Style ---*/
+
+:root {
+    --mainbackground: #2B2B2B;
+    --headerfooterbackground: #000000;
+    --maintext: #F5F5F5;
+    --buttonandoutline: #6788C2;
+    --textheadings: #C22121;
+    --maxwidth: 1280px;
+    --font: 'Martel Sans', sans-serif;
+    --borderradius: 0.5rem;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: var(--font);
+    font-size: 18px;
+    color: var(--maintext);
+    background: var(--mainbackground);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+img {
+    max-width: 100%;
+}
+
+h2, h3, p {
+    margin: 1rem 0;
+}
+
+h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--textheadings);
+}
+
+h3 {
+    font-size: 1.8rem;
+    font-weight: 300;
+}
+
+/* global header */
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.5rem 2rem;
+    background: var(--headerfooterbackground);
+}
+
+header h1 {
+    margin: 0;
+}
+
+header h1 a {
+    display: block;
+    width: 156px;
+    height: 236px;
+    background: transparent url('../OpImg/headerlogo156x236.png') no-repeat top left;
+    background-size: contain;
+    text-indent: -99999px;
+    overflow: hidden;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+}
+
+nav.main ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+nav.main a {
+    display: block;
+    padding: 0.5rem 0.4rem;
+    color: var(--maintext);
+    text-decoration: none;
+    font-size: 1.6rem;
+}
+
+nav.main a:hover {
+    color: var(--textheadings);
+}
+
+/* active naviagtion page link turns red */
+body.home nav.main a[href="index.html"],
+body.lessons nav.main a[href="lessons.html"],
+body.membership nav.main a[href="membership.html"],
+body.instructors nav.main a[href="instructors.html"],
+body.aboutus nav.main a[href="aboutUs.html"],
+body.contact nav.main a[href="contact.html"]{
+    color: var(--textheadings);
+    font-weight: 700;
+}
+
+a.btnHeader, button.btnsubmit, button.btncontact {
+    background: var(--buttonandoutline);
+    color: var(--maintext);  
+    font-size: 2rem;
+    text-decoration: none;
+    text-align: center;
+    padding: 0.5rem 1.5rem;
+    border: 0;
+    cursor: pointer;
+}
+
+a.btnjoin {
+    background: var(--buttonandoutline);
+    color: var(--maintext); 
+    font-size: 2rem;
+    text-decoration: none;
+    text-align: center;
+    padding: 0.5rem 1.5rem;
+    border: 0;
+    cursor: pointer;
+}
+
+a.btnSchedule {
+    background: var(--buttonandoutline);
+    color: var(--maintext);
+    font-size: 2rem;
+    text-decoration: none;
+    text-align: center;
+    padding: 1rem 1.5rem;
+    border: 0;
+    cursor: pointer;
+}
+
+a.btnHeader:hover, button.btnsubmit:hover, a.btnjoin:hover, a.btnSchedule:hover, button.btncontact:hover {
+    opacity: 0.7;
+}
+
+a.btnHeader {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    z-index: 2;
+}
+
+main {
+    max-width: var(--maxwidth);
+    width: 100%;
+    box-sizing: border-box;
+    padding: 1rem;
+}
+
+div.boxrow {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+    margin: 0 0 2rem 0;
+}
+
+div.box {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 400px;
+    max-width: 500px;
+    box-sizing: border-box;
+    padding: 0.8rem;
+    border: 5px solid var(--buttonandoutline);
+    text-align: center;
+}
+
+div.box img {
+    width: 100%;
+}
+
+div.box h3 {
+    margin: 0.5rem 0;
+}
+
+div.box p {
+    margin: 0.3rem;
+}
+
+div.box ul {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+    text-align: left;
+}
+
+div.boxfooter {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding: 0.5rem 2rem 0 2rem;
+}
+
+/* footer */
+
+footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 1rem 2rem;
+    background: var(--headerfooterbackground);
+}
+
+nav.footernav {
+    order: 1;
+}
+
+nav.footernav ul {
+    flex-direction: column;
+}
+
+nav.footernav a {
+    color: var(--maintext);
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+nav.footernav a:hover {
+    color: var(--textheadings);
+}
+
+nav.media {
+    order: 2;
+    margin-left: auto;
+}
+
+nav.media ul {
+    gap: 0.5rem;
+}
+
+nav.media a {
+    display: block;
+    width: 100px;
+    height: 100px;
+    text-indent: -999999px;
+    background-size: contain;
+}
+
+nav.media a:hover {
+    opacity: 0.7;
+}
+
+nav.media a.tiktok {
+    background: transparent url('../OpImg/tiktok100x100.png') no-repeat center;
+}
+nav.media a.facebook {
+    background: transparent url('../OpImg/facebook100x100.png') no-repeat center;
+}
+nav.media a.twitter {
+    background: transparent url('../OpImg/twitter100x100.png') no-repeat center;
+}
+nav.media a.instagram {
+    background: transparent url('../OpImg/instagram100x100.png') no-repeat center;
+}
+
+a.footerlogo {
+    order: 3;
+    margin-left: 1.5rem;
+}
+
+a.footerlogo img {
+    display: block;
+    width: 6rem;
+}
+
+#copyright {
+    position: absolute;
+    bottom: 0.8rem;
+    left: 40%;
+}
+
+input, textarea, select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.5rem 0.6rem;
+    font-family: var(--font);
+    font-size: 1rem;
+    color: var(--maintext);
+    background: var(--mainbackground);
+    border: 2px solid var(--buttonandoutline);
+}
+
+/*-- homepage --*/
+body.home header {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)) ,var(--headerfooterbackground) url('../OpImg/herobanner1920x1000.jpg') no-repeat fixed top right;
+    background-size: cover;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    min-height: 80vh;
+    position: inherit;
+}
+
+body.home header h1 a {
+    display: block;
+    width: 225px;
+    height: 341px;
+    background: transparent url('../OpImg/homelogo225x341.png') no-repeat top left;
+    background-size: contain;
+    text-indent: -99999px;
+}
+
+body.home div.herocontent h2 {
+    margin: 0;
+    font-size: 5rem;
+    font-weight: 700;
+    color: var(--textheadings);
+}
+
+body.home div.herocontent p {
+    font-size: 1.5rem;
+}
+
+body.home nav.main {
+    align-self: center;
+}
+
+body.home nav.main a {
+    font-size: 1.4rem;
+}
+
+div.schedulerow {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    padding-bottom: 2rem;
+}
+
+div.boximg {
+    position: relative;
+    flex: 1 1 300px;
+    max-width: 500px;
+}
+
+div.boximg img {
+    display: block;
+    width: 100%;
+}
+
+div.boximg p {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0.4rem 0;
+    background: rgba(0, 0, 0, 0.7);
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+/* lessons page style */
+div.classcolumn {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+div.classrow, div.classrowopposite {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 1rem;
+    border: 5px solid var(--buttonandoutline);
+}
+
+div.classrow {
+    flex-direction: row;
+}
+
+div.classrowopposite {
+    flex-direction: row-reverse;
+}
+
+div.classcontent {
+    text-align: center;
+}
+
+div.classcontent p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    margin: 0;
+}
+
+th, td {
+    padding: 0.4rem;
+    font-size: 1rem;
+    border: 2px solid var(--buttonandoutline);
+}
+
+/* account page */
+div.box form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+div.login {
+    align-self: flex-start;
+}
+
+div.box form label {
+    display: none;
+}
+
+div.box form label[for="membership"] {
+    display: block;
+    text-align: left;
+}
+
+div.box form button.btnsubmit {
+    font-size: 2rem;
+    align-self: center;
+}
+
+/* about us page style */
+div.aboutcontent {
+    margin: 0;
+    padding: 2rem;
+    text-align: center;
+}
+
+div.aboutcontent p {
+    font-size: 1.2rem;
+}
+
+/* contact page style */
+div.formrow {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 3rem;
+    margin: 0;
+    padding-bottom: 2rem;
+}
+
+div.formrow label {
+    width: 10rem;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+div.formrow textarea {
+    height: 10rem;
+    resize: none;
+}
+
+main button.btncontact {
+    display: block;
+    margin: auto;
+}
+
+div.findusrow {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+div.googlemap{
+    width: 40rem;
+    height: 20rem;
+}
+
+div.googlemap iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+div.contactdetails p {
+    margin: 0;
+}
+
+div.address {
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+/* small tablets or smaller screens */
+@media (max-width: 820px) {
+    h2 {
+        font-size: 2.5rem;
+    }
+
+    body.home div.herocontent h2 {
+        font-size: 3.5rem;
+    }
+
+    div.box, div.boximg {
+        flex: 1 1 250px;
+    }
+
+    div.findusrow {
+        flex-direction: column;
+    }
+
+    div.googlemap {
+        width: 100%;
+    }
+
+    footer {
+        flex-wrap: wrap;
+    }
+
+    #copyright {
+        position: static;
+        order: 4;
+        text-align: center;
+        margin-top: 1rem;
+    }
+
+    header h1 a {
+        width: 120px;
+        height: 180px;
+    }
+
+    body.home header h1 a {
+        width: 170px;
+        height: 258px;
+    }
+
+    nav.media a {
+        width: 70px;
+        height: 70px;
+    }
+
+    nav.media a.tiktok, nav.media a.facebook, nav.media a.instagram, nav.media a.twitter {
+        background-size: contain;
+    }
+}
+
+/* mobile or smaller */
+@media (max-width: 500px) {
+    html, body {
+        font-size: 16px;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    main {
+        padding: 0.5rem;
+    }
+
+    div.box, div.boximg {
+        flex: 1 1 100%;
+    }
+
+    a.btnHeader {
+        font-size: 1.4rem;
+        padding: 0.4rem 1rem;
+    }
+
+    nav.main a {
+        font-size: 1rem;
+    }
+
+    header h1 a {
+        width: 90px;
+        height: 135px;
+    }
+    
+    body.home header h1 a {
+        width: 120px;
+        height: 180px;
+    }
+
+    body.home nav.main a {
+        font-size: 1.1rem;
+    }
+
+    body.home div.herocontent h2 {
+        font-size: 2.5rem;
+    }
+
+    body.home div.herocontent p {
+        font-size: 1rem;
+    }
+
+    div.schedulerow {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    div.classrow, div.classrowopposite {
+        flex-direction: column;
+    }
+
+    div.classrow img, div.classrowopposite img {
+        width: 100%;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    th, td {
+        font-size: 0.8rem;
+    }
+
+    div.formrow {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    div.formrow label {
+        text-align: left;
+        font-size: 1.2rem;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    nav.footernav ul {
+        align-items: center;
+    }
+
+    nav.media, a.footerlogo {
+        margin: 0;
+    }
+
+    nav.media ul {
+        justify-content: center;
+    }
+
+    nav.media a {
+        width: 50px;
+        height: 50px;
+    }
+
+    nav.media a.tiktok, nav.media a.facebook, nav.media a.instagram, nav.media a.twitter {
+        background-size: contain;
+    }
+}

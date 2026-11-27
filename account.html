@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>DoBu Martial Arts | Account</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/stylesheet.css" />
+  </head>
+  <body>
+    <header>
+      <h1><a href="index.html">DoBu Martial Arts</a></h1>
+      <a class="btnHeader" href="account.html"> Join </a>
+      <nav class="main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lessons.html">Lessons</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="instructors.html">Instructors</a></li>
+          <li><a href="aboutUs.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h2>Account Login</h2>
+      <div class="boxrow">
+        <div class="box">
+          <h3>New Members</h3>
+          <form action="#" method="post">
+            <label for="fullname">Full Name</label>
+            <input
+              type="text"
+              name="fullname"
+              id="fullname"
+              required
+              placeholder="Full Name"
+            />
+
+            <label for="email">Email</label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              required
+              placeholder="Email"
+              pattern="[0-9a-zA-Z.-_']+@[0-9a-zA-Z.-_]+\.[0-9A-Za-z]{2,4}"
+              title="A full valid email address e.g. (name@domain.com)"
+            />
+
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              name="phone"
+              id="phone"
+              required
+              placeholder="Phone Number"
+            />
+
+            <label for="password">Password</label>
+            <input
+              type="password"
+              name="password"
+              id="password"
+              required
+              placeholder="Password"
+            />
+
+            <label for="dob">Date of Brith</label>
+            <input type="date" id="dob" name="dob" required />
+
+            <label for="membership">Membership Type:</label>
+            <select id="membership" name="membership">
+              <option>Basic: £25 per month</option>
+              <option>Intermediate: £35 per month</option>
+              <option>Advanced: £45 per month</option>
+              <option>Elite: £60 per month</option>
+              <option>Private Tutiton: £15 per hour</option>
+              <option>Junior: £25 per month</option>
+              <option>Self Defence: £180 (6weeks)</option>
+              <option>Fitness Room: £6 per visit</option>
+              <option>Personal Fitness Training: £35 per hour</option>
+            </select>
+
+            <button type="submit" class="btnsubmit">Join</button>
+          </form>
+        </div>
+
+        <div class="box login">
+          <h3>Exisiting Members</h3>
+          <form action="#" method="post">
+            <label for="existingemail">Email</label>
+            <input
+              type="email"
+              name="email"
+              id="existingemail"
+              required
+              placeholder="Email"
+              pattern="[0-9a-zA-Z.-_']+@[0-9a-zA-Z.-_]+\.[0-9A-Za-z]{2,4}"
+              title="A full valid email address e.g. (name@domain.com)"
+            />
+            <label for="existingpassword">Password</label>
+            <input
+              type="password"
+              name="password"
+              id="existingpassword"
+              required
+              placeholder="Password"
+            />
+            <button type="submit" class="btnsubmit">Log In</button>
+          </form>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <nav class="footernav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="lessons.html">Lessons</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="instructors.html">Instructors</a></li>
+          <li><a href="aboutUs.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <nav class="media">
+        <ul>
+          <li><a href="https://tiktok.com" class="tiktok">Tiktok</a></li>
+          <li><a href="https://facebook.com" class="facebook">Facebook</a></li>
+          <li><a href="https://x.com" class="twitter">Twitter</a></li>
+          <li>
+            <a href="https://instagram.com" class="instagram">Instagram</a>
+          </li>
+        </ul>
+      </nav>
+      <a class="footerlogo" href="index.html"
+        ><img src="OpImg/footerLogo172x260.png" alt="DoBu Martial Arts Logo"
+      /></a>
+      <aside id="copyright">&copy; 2026 Copyright DoBu Martial Arts</aside>
+    </footer>
+  </body>
+</html>
